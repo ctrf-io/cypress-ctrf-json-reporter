@@ -94,7 +94,7 @@
 		"tsup": "9.0.0",
 		"tsx": "4.23.17",
 		"typescript": "npm:@typescript/typescript6@6.0.2",
-		"ajv": "8.20.0",
+		"ajv": "8.21.0",
 		"ajv-formats": "3.0.1",
 		"cypress": "16.7.0"
 	},
